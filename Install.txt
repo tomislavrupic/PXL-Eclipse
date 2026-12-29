@@ -1,0 +1,35 @@
+PXL ECLIPSE   /   0.2.1
+POSSESSED PLUGINS   002     •     PIXEL RECORDS
+macOS 12 or later  •  Apple Silicon
+
+Choose any of the three formats. You can listen without a DAW.
+
+Standalone
+Copy “PXL Eclipse.app” to Applications. Open your copy and hold a planet.
+Choose Glass Lattice and turn on Orbit to hear a moving pattern.
+Press TIDE beside the logo to change the animation. Drop a recording
+into the app and switch to Input to play your own sound.
+
+Audio Unit and VST3
+Quit your audio host. If updating, back up your previous copy outside
+the plug-in folders. In Finder press Shift-Command-G, paste the path
+for your format and press Return. Create the final folder if needed.
+
+Copy “PXL Eclipse.component” to
+~/Library/Audio/Plug-Ins/Components/
+
+Copy “PXL Eclipse.vst3” to
+~/Library/Audio/Plug-Ins/VST3/
+
+Eject the disk image. Reopen your host and rescan plug-ins if needed.
+Choose PXL Eclipse under Pixel Records. Route audio and MIDI
+to the effect. The AU is a MIDI-controlled effect. If your host
+requires it, select a sidechain input. Notes 60–83 play the planets.
+To uninstall, quit your host and remove the copies you installed.
+
+Demo and guide
+https://tomislavrupic.github.io/PXL-Eclipse/
+
+This software is based in part on the work of the Independent JPEG Group.
+Portions adapted from Mutable Instruments Clouds by Emilie Gillet.
+See the Licenses folder for credits and third-party notices.
