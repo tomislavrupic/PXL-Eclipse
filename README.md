@@ -1,6 +1,6 @@
 # PXL Eclipse · Possessed Plugins 002
 
-[Watch Eclipse play](https://tomislavrupic.github.io/PXL-Eclipse/) · [Download for Mac](https://github.com/tomislavrupic/PXL-Eclipse/releases/download/v0.2.1/PXL-Eclipse-0.2.1-Apple-Silicon.dmg) · [User guide](Guide.md)
+[Watch Eclipse play](https://tomislavrupic.github.io/PXL-Eclipse/) · [Windows x64 preview](https://github.com/tomislavrupic/PXL-Eclipse/releases/download/v0.2.1/PXL-Eclipse-0.2.1-Windows-x64.zip) · [Download for Mac](https://github.com/tomislavrupic/PXL-Eclipse/releases/download/v0.2.1/PXL-Eclipse-0.2.1-Apple-Silicon.dmg) · [User guide](Guide.md)
 
 [![PXL Eclipse](media/cover.jpg)](https://tomislavrupic.github.io/PXL-Eclipse/)
 

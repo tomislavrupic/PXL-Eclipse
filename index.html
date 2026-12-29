@@ -4,12 +4,12 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>PXL Eclipse — Possessed Plugins 002 · Pixel Records</title>
-  <meta name="description" content="A granular delay and playable instrument for Mac. Turn a recording into 24 planets, paint rhythms on a 16-step orbit and strum the stars.">
+  <meta name="description" content="A granular delay and playable instrument for Mac and Windows. Turn a recording into 24 planets, paint rhythms on a 16-step orbit and strum the stars.">
   <link rel="canonical" href="https://tomislavrupic.github.io/PXL-Eclipse/">
   <meta property="og:url" content="https://tomislavrupic.github.io/PXL-Eclipse/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="PXL Eclipse · Possessed Plugins 002">
-  <meta property="og:description" content="Play your recordings as 24 planets. Watch the artwork react to the music, then try Eclipse on your Mac.">
+  <meta property="og:description" content="Play your recordings as 24 planets. Watch the artwork react to the music, then try Eclipse on Mac or Windows.">
   <meta property="og:image" content="https://tomislavrupic.github.io/PXL-Eclipse/media/cover.jpg">
   <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="PXL Eclipse with 24 red and blue planets above streams of stars">
@@ -19,7 +19,7 @@
   <link rel="icon" href="media/icon.png">
   <link rel="preload" href="media/Display.ttf" as="font" type="font/ttf" crossorigin>
   <script>try{if(localStorage.eclipseTheme==='light')document.documentElement.dataset.theme='light'}catch{}</script>
-  <link rel="stylesheet" href="style.css?v=series-003">
+  <link rel="stylesheet" href="style.css?v=win-x64-1">
   <script defer src="player.js"></script>
 <noscript><style>#play,#full,.transport,.tour{display:none!important}</style></noscript>
 </head>
@@ -51,10 +51,11 @@
         <h1 id="title"><span class="sr">PXL </span>ECLIPSE</h1>
         <p class="lead">Turn a recording into 24 playable planets. Draw a rhythm in orbit. Strum the stars.</p>
         <div class="actions">
-          <a class="button primary" id="download" href="https://github.com/tomislavrupic/PXL-Eclipse/releases/download/v0.2.1/PXL-Eclipse-0.2.1-Apple-Silicon.dmg"><svg aria-hidden="true"><use href="#down"/></svg>Download for Mac</a>
+          <a class="button primary" id="download" href="https://github.com/tomislavrupic/PXL-Eclipse/releases/download/v0.2.1/PXL-Eclipse-0.2.1-Apple-Silicon.dmg"><svg aria-hidden="true"><use href="#down"/></svg>Mac</a>
+          <a class="button primary windows" href="https://github.com/tomislavrupic/PXL-Eclipse/releases/download/v0.2.1/PXL-Eclipse-0.2.1-Windows-x64.zip"><svg aria-hidden="true"><use href="#down"/></svg>Windows x64</a>
           <button type="button" class="button play" id="play" aria-controls="demo"><svg aria-hidden="true"><use href="#start"/></svg><span>Play demo</span></button>
         </div>
-        <p class="spec">Apple Silicon <b>·</b> macOS 12+ <b>·</b> AU / VST3 / Standalone</p>
+        <p class="spec">Standalone + VST3 <b>·</b> Mac (Apple Silicon) + AU <b>·</b> <a href="#install">Windows preview · unsigned</a></p>
       </div>
       <div class="screen" id="watch">
         <div class="film">
@@ -106,11 +107,14 @@
       <h2 id="installTitle">PXL Eclipse</h2>
       <p class="explain">For Apple Silicon Macs running macOS 12 or later. The signed, Apple-notarized disk image includes the standalone app, Audio Unit and VST3.</p>
       <a class="button primary" href="https://github.com/tomislavrupic/PXL-Eclipse/releases/download/v0.2.1/PXL-Eclipse-0.2.1-Apple-Silicon.dmg"><svg aria-hidden="true"><use href="#down"/></svg>Download for Mac</a>
+      <p class="explain">Windows x64 preview · Unsigned standalone app and VST3. Animated artwork requires Direct3D 11.</p>
+      <a class="button primary windows" href="https://github.com/tomislavrupic/PXL-Eclipse/releases/download/v0.2.1/PXL-Eclipse-0.2.1-Windows-x64.zip"><svg aria-hidden="true"><use href="#down"/></svg>Download for Windows x64</a>
       <p class="spec"><a href="SHA256SUMS.txt">SHA-256</a> <b>·</b> <a href="https://github.com/tomislavrupic/PXL-Eclipse/releases/tag/v0.2.1">Release notes ↗</a></p>
     </div>
     <div class="how">
-      <details open><summary>Play without a DAW</summary><p>Open the DMG. Drag <strong>PXL Eclipse.app</strong> into Applications and open your copy. Click a planet or drag across the strands. Drop in a track, press Play and choose Input to play your own sound.</p></details>
-      <details><summary>Install the Audio Unit or VST3</summary><p>Quit your host. In Finder press ⇧⌘G and paste the folder for your format. Copy the matching plug-in from the DMG. Create the folder if needed.</p>
+      <details open><summary>Install on Windows x64</summary><p>Extract the ZIP first. Open <strong>PXL Eclipse.exe</strong> to play standalone. For a DAW, copy the entire <strong>PXL Eclipse.vst3</strong> folder into<code>C:\Program Files\Common Files\VST3</code>Reopen your DAW and rescan plug-ins.</p></details>
+      <details open><summary>Mac · Play without a DAW</summary><p>Open the DMG. Drag <strong>PXL Eclipse.app</strong> into Applications and open your copy. Click a planet or drag across the strands. Drop in a track, press Play and choose Input to play your own sound.</p></details>
+      <details><summary>Mac · Install the Audio Unit or VST3</summary><p>Quit your host. In Finder press ⇧⌘G and paste the folder for your format. Copy the matching plug-in from the DMG. Create the folder if needed.</p>
       <p>Audio Unit · PXL Eclipse.component<code>~/Library/Audio/Plug-Ins/Components/</code></p>
       <p>VST3 · PXL Eclipse.vst3<code>~/Library/Audio/Plug-Ins/VST3/</code></p>
       <p>Eject the disk image, reopen your host and rescan if needed. The AU is a MIDI-controlled effect. The VST3 is an audio effect with MIDI input. MIDI notes 60–83 trigger the 24 planets.</p></details>
