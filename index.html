@@ -19,7 +19,7 @@
   <link rel="icon" href="media/icon.png">
   <link rel="preload" href="media/Display.ttf" as="font" type="font/ttf" crossorigin>
   <script>try{if(localStorage.eclipseTheme==='light')document.documentElement.dataset.theme='light'}catch{}</script>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=series-003">
   <script defer src="player.js"></script>
 <noscript><style>#play,#full,.transport,.tour{display:none!important}</style></noscript>
 </head>
@@ -37,7 +37,7 @@
   <symbol id="loop" viewBox="0 0 24 24"><path d="M2 12a6 6 0 0 1 6-6h11l-3-3m3 3-3 3m6 3a6 6 0 0 1-6 6H5l3 3m-3-3 3-3"/></symbol>
 </svg>
 <header class="wrap">
-  <a class="brand" href="#top" aria-label="Pixel Records, back to top"><svg aria-hidden="true"><use href="#brand"/></svg>PIXEL RECORDS</a>
+  <a class="brand" href="https://tomislav-rupic.com/" aria-label="Pixel Records home"><svg aria-hidden="true"><use href="#brand"/></svg>PIXEL RECORDS</a>
   <nav aria-label="Main"><a href="#instrument">Explore</a><a href="#install">Install</a>
     <a class="gh" href="https://github.com/tomislavrupic/PXL-Eclipse">GitHub <svg aria-hidden="true"><use href="#out"/></svg></a>
     <button id="theme" type="button" aria-label="Toggle light mode"><svg aria-hidden="true"><use class="dark-only" href="#sun"/><use class="light-only" href="#moon"/></svg></button>
@@ -47,7 +47,7 @@
   <section class="hero" aria-labelledby="title">
     <div class="wrap stage">
       <div class="intro">
-        <p class="kicker"><svg class="eclipse" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="10"/><path d="M16 6A10 10 0 0 0 16 26Q8 16 16 6Z" fill="currentColor"/><ellipse cx="16" cy="16" rx="16" ry="3" transform="rotate(-27 16 16)"/></svg>Possessed Plugins <span class="edition">002</span></p>
+        <a class="kicker collection" href="#series"><svg class="eclipse" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="10"/><path d="M16 6A10 10 0 0 0 16 26Q8 16 16 6Z" fill="currentColor"/><ellipse cx="16" cy="16" rx="16" ry="3" transform="rotate(-27 16 16)"/></svg>Possessed Plugins <span class="edition">002</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 9l7 7 7-7"/></svg></a>
         <h1 id="title"><span class="sr">PXL </span>ECLIPSE</h1>
         <p class="lead">Turn a recording into 24 playable planets. Draw a rhythm in orbit. Strum the stars.</p>
         <div class="actions">
@@ -117,7 +117,19 @@
       <details><summary>Switch on Tide</summary><p>Click Tide beside the Eclipse logo to toggle the animated painting. Bass sends a ripple across the sky, mids move the strands and highs light their tips. The switch leaves the sound alone.</p><p><a href="https://github.com/tomislavrupic/PXL-Eclipse/blob/main/Guide.md">Read the full guide ↗</a></p></details>
     </div>
   </section>
+  <nav class="wrap series" id="series" aria-label="More Possessed Plugins">
+    <a class="sibling parallax" href="https://tomislavrupic.github.io/PXL-Parallax/">
+      <span class="kicker">Possessed Plugins <span class="edition">001</span></span>
+      <span class="other">PXL Parallax <svg aria-hidden="true"><use href="#out"/></svg></span>
+      <span>Widen a mono track and move it around your head.</span>
+    </a>
+    <a class="sibling strata" href="https://tomislavrupic.github.io/PXL-Strata-Possessed/">
+      <span class="kicker">Possessed Plugins <span class="edition">003</span></span>
+      <span class="other">PXL Strata <svg aria-hidden="true"><use href="#out"/></svg></span>
+      <span>Shape a mix with two stages of compression and transformer colour.</span>
+    </a>
+  </nav>
 </main>
-<footer class="wrap"><span>© 2026 Pixel Records · Art by Tomislav Rupic</span><a href="https://tomislavrupic.github.io/PXL-Parallax/">← Possessed Plugins 001 · PXL Parallax</a><a href="#top">Back to top ↑</a></footer>
+<footer class="wrap"><span>© 2026 Pixel Records · Art by <a href="https://tomislav-rupic.com/">Tomislav Rupic ↗</a></span><a href="#top">Back to top ↑</a></footer>
 </body>
 </html>

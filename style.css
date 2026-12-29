@@ -144,3 +144,26 @@ footer{gap:20px;border-top:1px solid var(--line);color:var(--muted);font-size:13
 @media(max-width:860px){.tour{gap:17px}.tour button{font-size:14px;gap:6px}.kicker .eclipse{width:25px}}
 @media(max-width:740px){#detail{min-height:7.5em}.tour{justify-content:space-between}#full{top:12%;opacity:.66}.lens{max-width:440px;margin:auto;width:100%}.screen::before{opacity:.5}}
 @media(max-width:364px){.tour{gap:8px}.tour button{font-size:13px}}
+
+/* Possessed Plugins */
+.brand{min-height:44px}
+.collection{width:fit-content}
+.collection:hover{color:var(--ink)}
+.collection svg:last-child{width:16px}
+.series{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:0;border-top:1px solid var(--line);padding:clamp(28px,4vw,60px) 0}
+.sibling{display:flex;flex-direction:column;align-items:flex-start;gap:12px;padding-right:4vw}
+.sibling+.sibling{padding:0 0 0 4vw;border-left:1px solid var(--line)}
+.sibling.parallax{--accent:#ffda4c}
+.sibling.eclipse{--accent:#92ecff}
+.sibling.strata{--accent:#ff9d59}
+[data-theme=light] .sibling.parallax{--accent:#8f5300}
+[data-theme=light] .sibling.eclipse{--accent:#04556a}
+[data-theme=light] .sibling.strata{--accent:#a83c0a}
+.sibling .kicker,.sibling:hover,.sibling:focus-visible{color:var(--accent)}
+.sibling .other{display:inline-flex;align-items:center;gap:10px;font:700 clamp(20px,2.1vw,30px)/1.25 var(--display);letter-spacing:-.03em}
+.sibling>span:last-child{font:400 16px/1.5 "Helvetica Neue",Helvetica,Arial,sans-serif;color:var(--copy);text-wrap:pretty}
+@media(max-width:740px){
+ .series{grid-template-columns:1fr;padding:0}
+ .sibling,.sibling+.sibling{padding:28px 0;border-left:0}
+ .sibling+.sibling{border-top:1px solid var(--line)}
+}
